@@ -117,3 +117,5 @@ So whether you're monitoring air quality on a neighborhood walk, running a commu
 For full details, see the [AirBeam Mini User's Guide](https://www.habitatmap.org/airbeam/users-guide-airbeammini).
 
 Planning a field study or community project with several monitors? Email us at [info@habitatmap.org](mailto:info@habitatmap.org) for a quote.
+
+<iframe width="752" height="424" src="https://www.youtube.com/embed/MHatFU5t8xo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
