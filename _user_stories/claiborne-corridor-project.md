@@ -7,7 +7,7 @@ intro: LSU Health New Orleans, with support from the US Environmental Protection
   Agency, is using the AirBeam to conduct research to better understand
   environmental hazards, exposures, and related health outcomes in the Claiborne
   Corridor. Their findings have been captured in the <a
-  href="https://sph.lsuhsc.edu/research/researchers-and-studies/claiborne-corridor-study//">Claiborne
+  href="https://publichealth.lsuhsc.edu/research/researchers-and-studies/claiborne-corridor-study/media-and-reports.aspx">Claiborne
   Corridor Study</a>.
 type: Researchers
 order: 6
