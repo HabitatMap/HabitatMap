@@ -21,10 +21,9 @@ AirBeam Mini and AirCasting put the power of science in the hands of everyday pe
 
 Watch the new documentary and see how communities are using data to fight for cleaner air!
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/MggTXNsYPRQ?si=0UT0rgtDn2kcQ5Jo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>/
+<iframe width="560" height="315" src="https://www.youtube.com/embed/MggTXNsYPRQ?si=ngsHhn_UMLCrVX1L" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-## \
-Recording with AirBeam Mini. No Wi-Fi? No Problem.
+## Recording with AirBeam Mini. No Wi-Fi? No Problem.
 
 Some of the places that need air monitoring most have little or no internet: rural roads, bike routes, field sites, and parks far from a router. Our [new blog](https://www.habitatmap.org/blog/how-to-record-airbeam-mini-data-without-wi-fi-or-internet) explains how AirBeam Mini keeps working there. When its Bluetooth or Wi-Fi connection drops, the Mini saves readings to its own storage and uploads them on its own once it reconnects.[ ](https://www.habitatmap.org/blog/how-to-record-airbeam-mini-data-without-wi-fi-or-internet)
 
